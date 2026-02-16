@@ -949,57 +949,65 @@ a:focus {
 /* Skills */
 
 .skills-container {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 2rem;
-    padding: 1rem;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    padding: 1rem 0;
 }
 
 .skill-category {
-    flex: 1;
-    min-width: 250px;
     background: var(--item-background);
     -webkit-backdrop-filter: blur(4px);
     backdrop-filter: blur(4px);
-    border: none;
-    border-radius: 20px;
+    border-radius: 15px;
     padding: 1.5rem;
-    transition: all 250ms linear;
     box-shadow: var(--bs);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .skill-category:hover {
-    box-shadow: 0 0 25px rgba(252, 227, 3, 0.6);
-    border: none;
     transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2), 0 0 15px rgba(252, 227, 3, 0.2);
+    border-color: rgba(252, 227, 3, 0.3);
 }
 
 .skill-name {
     color: var(--clr-accent);
     font-weight: var(--fw-bold);
-    font-size: var(--fs-h3);
+    font-size: 1.1rem;
     margin-bottom: 1rem;
-    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 0.5rem;
 }
 
 .skill-list {
     list-style: none;
     padding: 0;
     margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
 }
 
 .skill-list li {
-    font-size: var(--fs-body);
+    font-size: 0.9rem;
     color: var(--clr-two);
-    padding: 0.2rem 0;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 0.4em 0.8em;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
     transition: all 0.2s ease;
 }
 
 .skill-list li:hover {
-    color: var(--clr-accent);
-    transform: translateX(5px);
-    transition: all 0.2s ease;
+    color: var(--clr-one);
+    background: var(--clr-accent);
+    border-color: var(--clr-accent);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(252, 227, 3, 0.2);
 }
 
 /* Social */
